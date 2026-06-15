@@ -1,0 +1,6 @@
+# Generated renderings (built from the .md/.xml via the Makefile)
+*.txt
+*.html
+
+# kramdown-rfc reference cache
+.refcache/
